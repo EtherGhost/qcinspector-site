@@ -1,0 +1,220 @@
+# QC Inspector — Privacy Policy
+
+_Last updated 15 September 2026. Applies to QC Inspector (`se.cloudsite.qcinspector`) on Android and desktop._
+
+**Short version:** QC Inspector collects nothing. The app has no internet permission, contains no
+analytics, advertising or crash reporting, and has no user accounts. Every inspection, photo and
+report you create stays on your device, under your control.
+
+Contact: **qcinspectorapp@gmail.com**
+
+_[Svenska version nedan](#qc-inspector--integritetspolicy)_
+
+---
+
+## 1. Who is responsible
+
+QC Inspector is developed and published by the developer listed on the app's Google Play store
+listing. Questions about this policy can be sent to qcinspectorapp@gmail.com.
+
+## 2. What the app collects about you
+
+Nothing. The developer does not collect, receive, transmit, store, sell or share any personal data
+from this app. This is not a policy commitment we ask you to take on trust — it is a property of
+how the app is built:
+
+- The Android app does **not request the `INTERNET` permission**. It is technically incapable of
+  sending your data anywhere.
+- There is no analytics, telemetry, advertising, attribution or crash-reporting code in the app.
+- There are no user accounts, sign-in, registration or cloud sync. The app has no server.
+- The app does not access your device's location, contacts, calendar, microphone, call logs or
+  installed-app list.
+
+## 3. What the app stores on your device
+
+QC Inspector is an offline tool for recording quality-control inspections. To do that, it stores
+the following in the app's own private storage on your device:
+
+- Inspection records — document numbers, dates, checkpoint answers, comments and notes you type in.
+- Company, project and client details you enter, including any company logo you add.
+- Photos you attach to an inspection.
+- Generated PDF inspection reports.
+- App settings — such as your chosen language, layout and photo-compression preference.
+
+This information is yours. It is written to your device only, and it is never sent to the developer
+or to any third party by the app.
+
+## 4. Camera and photos
+
+When you attach a photo, QC Inspector hands the job to your device's own camera app or file picker
+rather than operating the camera itself. The app declares no `CAMERA` permission — the camera app
+you choose handles its own permissions under its own privacy policy. The resulting image is saved
+into QC Inspector's private app storage and attached to the inspection you were working on.
+
+## 5. When data leaves your device
+
+Data leaves your device only when _you_ deliberately send it, using one of these actions:
+
+- **Share** — hands a generated PDF report to Android's share sheet, so you can pass it to an app
+  you pick.
+- **Email** — opens your own email app with the report attached. QC Inspector does not send the
+  message; your email app and provider do.
+- **Export to folder** — writes a copy of your data to a folder you choose, including a location on
+  cloud storage if that is what you select.
+- **Report and question-bank packages** — exports a file you can hand to a colleague.
+
+In every case you choose the destination, and your data goes there directly. It does not pass
+through the developer, and the developer receives no copy and no notification. Once you have sent a
+report to another app, service or person, that recipient's own terms and privacy policy apply to it.
+
+## 6. Android backup
+
+The app opts out of Android's Auto Backup. Your inspection data is therefore **not** copied into the
+device backup held in your Google account, and no copy of it reaches Google or the developer through
+that route.
+
+The practical consequence is that the only backup of your inspections is the one you make yourself.
+Use **Settings → Backup → Export to folder** regularly, and before resetting or replacing your
+device.
+
+## 7. Children
+
+QC Inspector is a professional tool for industrial and construction quality inspections. It is not
+directed at children, and it collects no data from anyone, including children.
+
+## 8. Your rights over your data
+
+Because the developer never receives your data, there is no copy of it anywhere for us to disclose,
+correct or erase — you hold the only copy, and you control it directly:
+
+- **Access and portability** — use _Export to folder_, or the PDF and package exports, to take your
+  data out in an openly readable form at any time.
+- **Erasure** — delete individual inspections, photos or companies in the app. To remove everything,
+  clear the app's storage in your device settings or uninstall the app. Uninstalling deletes the
+  app's private data from the device.
+
+If you are in the EU or EEA, note that the rights under the GDPR apply to data a controller
+processes about you. As the developer processes none, these rights are satisfied by the direct
+control over your own data described above. If you believe otherwise, contact us at
+qcinspectorapp@gmail.com.
+
+## 9. Changes to this policy
+
+If the app ever changes in a way that affects this policy — for example, if a future version adds an
+optional online feature — this page will be updated before that version is released, and the date at
+the top will change. Material changes will also be noted in the app's release notes.
+
+## 10. Contact
+
+Questions about this policy or about the app: **qcinspectorapp@gmail.com**
+
+---
+---
+
+# QC Inspector — Integritetspolicy
+
+_Senast uppdaterad 15 september 2026. Gäller QC Inspector (`se.cloudsite.qcinspector`) för Android och dator._
+
+**Kort sagt:** QC Inspector samlar inte in någonting. Appen har ingen internetbehörighet, innehåller
+ingen analys, reklam eller kraschrapportering, och har inga användarkonton. Alla inspektioner, foton
+och rapporter du skapar stannar på din enhet, under din kontroll.
+
+Kontakt: **qcinspectorapp@gmail.com**
+
+## 1. Ansvarig
+
+QC Inspector utvecklas och ges ut av den utvecklare som anges i appens listning på Google Play.
+Frågor om denna policy kan skickas till qcinspectorapp@gmail.com.
+
+## 2. Vilka uppgifter appen samlar in om dig
+
+Inga. Utvecklaren samlar inte in, tar emot, överför, lagrar, säljer eller delar några
+personuppgifter från denna app. Det är inte bara ett löfte — det följer av hur appen är byggd:
+
+- Android-appen begär **inte behörigheten `INTERNET`**. Den är tekniskt oförmögen att skicka dina
+  uppgifter någonstans.
+- Appen innehåller ingen kod för analys, telemetri, reklam, attribuering eller kraschrapportering.
+- Det finns inga användarkonton, ingen inloggning, registrering eller molnsynkronisering. Appen har
+  ingen server.
+- Appen använder inte enhetens plats, kontakter, kalender, mikrofon, samtalslistor eller listan över
+  installerade appar.
+
+## 3. Vad appen lagrar på din enhet
+
+QC Inspector är ett offlineverktyg för att dokumentera kvalitetskontroller. För det ändamålet lagrar
+appen följande i sitt eget privata utrymme på din enhet:
+
+- Inspektioner — dokumentnummer, datum, svar på kontrollpunkter, kommentarer och anteckningar du
+  skriver in.
+- Uppgifter om företag, projekt och kunder som du anger, inklusive företagslogotyp.
+- Foton som du kopplar till en inspektion.
+- Genererade PDF-rapporter.
+- Appinställningar — till exempel språk, layout och vald bildkomprimering.
+
+Den här informationen är din. Den skrivs endast till din enhet och skickas aldrig till utvecklaren
+eller till någon tredje part av appen.
+
+## 4. Kamera och foton
+
+När du lägger till ett foto lämnar QC Inspector över uppgiften till enhetens egen kameraapp eller
+filväljare i stället för att själv styra kameran. Appen begär ingen `CAMERA`-behörighet — den
+kameraapp du väljer hanterar sina egna behörigheter under sin egen integritetspolicy. Bilden sparas
+sedan i QC Inspectors privata lagring och kopplas till den inspektion du arbetade med.
+
+## 5. När uppgifter lämnar din enhet
+
+Uppgifter lämnar din enhet endast när _du_ själv väljer att skicka dem, med någon av dessa
+funktioner:
+
+- **Dela** — lämnar en genererad PDF-rapport till Androids delningsmeny så att du kan skicka den
+  vidare till en app du väljer.
+- **E-post** — öppnar din egen e-postapp med rapporten bifogad. QC Inspector skickar inte
+  meddelandet; det gör din e-postapp och din e-postleverantör.
+- **Exportera till mapp** — skriver en kopia av dina uppgifter till en mapp du väljer, även en plats
+  i molnlagring om det är vad du väljer.
+- **Rapport- och frågebankspaket** — exporterar en fil som du kan lämna över till en kollega.
+
+I samtliga fall väljer du mottagaren, och dina uppgifter går dit direkt. De passerar inte
+utvecklaren, som varken får någon kopia eller någon avisering. När du väl har skickat en rapport
+till en annan app, tjänst eller person gäller mottagarens egna villkor och integritetspolicy för den.
+
+## 6. Säkerhetskopiering i Android
+
+Appen har valt bort Androids automatiska säkerhetskopiering. Dina inspektionsuppgifter kopieras
+därför **inte** till den säkerhetskopia som finns i ditt Google-konto, och ingen kopia av dem når
+Google eller utvecklaren den vägen.
+
+Den praktiska följden är att den enda säkerhetskopian av dina inspektioner är den du själv gör.
+Använd **Inställningar → Säkerhetskopiering → Exportera till mapp** regelbundet, och innan du
+återställer eller byter enhet.
+
+## 7. Barn
+
+QC Inspector är ett yrkesverktyg för kvalitetskontroll inom industri och byggande. Appen riktar sig
+inte till barn, och den samlar inte in uppgifter från någon — barn inkluderade.
+
+## 8. Dina rättigheter till dina uppgifter
+
+Eftersom utvecklaren aldrig tar emot dina uppgifter finns det ingen kopia någon annanstans att lämna
+ut, rätta eller radera — du har den enda kopian och kontrollerar den direkt:
+
+- **Tillgång och dataportabilitet** — använd _Exportera till mapp_, eller PDF- och paketexporterna,
+  för att när som helst ta ut dina uppgifter i läsbar form.
+- **Radering** — radera enskilda inspektioner, foton eller företag i appen. För att ta bort allt,
+  rensa appens lagring i enhetens inställningar eller avinstallera appen. Avinstallation raderar
+  appens privata data från enheten.
+
+För dig inom EU och EES gäller rättigheterna enligt GDPR de uppgifter som en personuppgiftsansvarig
+behandlar om dig. Eftersom utvecklaren inte behandlar några, uppfylls dessa rättigheter genom den
+direkta kontroll över dina egna uppgifter som beskrivs ovan. Om du anser något annat, kontakta oss
+på qcinspectorapp@gmail.com.
+
+## 9. Ändringar i denna policy
+
+Om appen någon gång ändras på ett sätt som påverkar denna policy — till exempel om en framtida
+version lägger till en valfri onlinefunktion — uppdateras denna sida innan den versionen släpps, och
+datumet högst upp ändras. Väsentliga ändringar noteras även i appens versionsinformation.
+
+## 10. Kontakt
+
+Frågor om denna policy eller om appen: **qcinspectorapp@gmail.com**
