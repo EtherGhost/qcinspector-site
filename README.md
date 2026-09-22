@@ -1,10 +1,11 @@
 # QC Inspector — Privacy Policy
 
-_Last updated 15 September 2026. Applies to QC Inspector (`se.cloudsite.qcinspector`) on Android and desktop._
+_Last updated 22 September 2026. Applies to QC Inspector (`se.cloudsite.qcinspector`) on Android and desktop._
 
-**Short version:** QC Inspector collects nothing. The app has no internet permission, contains no
-analytics, advertising or crash reporting, and has no user accounts. Every inspection, photo and
-report you create stays on your device, under your control.
+**Short version:** QC Inspector collects nothing. It contains no analytics, advertising or crash
+reporting and has no user accounts. Every inspection, photo and report you create stays on your
+device, under your control. The app reaches the network for one thing only: completing a purchase
+through Google Play.
 
 Contact: **qcinspectorapp@gmail.com**
 
@@ -23,9 +24,11 @@ Nothing. The developer does not collect, receive, transmit, store, sell or share
 from this app. This is not a policy commitment we ask you to take on trust — it is a property of
 how the app is built:
 
-- The Android app does **not request the `INTERNET` permission**. It is technically incapable of
-  sending your data anywhere.
-- There is no analytics, telemetry, advertising, attribution or crash-reporting code in the app.
+- **The app's only use of the network is Google Play's billing service**, for buying and restoring
+  purchases. It requests `INTERNET` and `ACCESS_NETWORK_STATE` for that reason alone, and that
+  traffic is between your device and Google. There is no developer server for it to reach.
+- There is no code in the app that uploads your inspections, photos or reports anywhere, and no
+  analytics, telemetry, advertising, attribution or crash-reporting code.
 - There are no user accounts, sign-in, registration or cloud sync. The app has no server.
 - The app does not access your device's location, contacts, calendar, microphone, call logs or
   installed-app list.
@@ -62,6 +65,10 @@ Data leaves your device only when _you_ deliberately send it, using one of these
 - **Export to folder** — writes a copy of your data to a folder you choose, including a location on
   cloud storage if that is what you select.
 - **Report and question-bank packages** — exports a file you can hand to a colleague.
+- **Buying or restoring a purchase** — handled by Google Play's billing service. Google processes
+  the payment and tells the app whether you own the item. The developer receives no payment
+  details and no personal data, only that answer. Google's own privacy policy governs that
+  transaction.
 
 In every case you choose the destination, and your data goes there directly. It does not pass
 through the developer, and the developer receives no copy and no notification. Once you have sent a
@@ -113,11 +120,12 @@ Questions about this policy or about the app: **qcinspectorapp@gmail.com**
 
 # QC Inspector — Integritetspolicy
 
-_Senast uppdaterad 15 september 2026. Gäller QC Inspector (`se.cloudsite.qcinspector`) för Android och dator._
+_Senast uppdaterad 22 september 2026. Gäller QC Inspector (`se.cloudsite.qcinspector`) för Android och dator._
 
-**Kort sagt:** QC Inspector samlar inte in någonting. Appen har ingen internetbehörighet, innehåller
-ingen analys, reklam eller kraschrapportering, och har inga användarkonton. Alla inspektioner, foton
-och rapporter du skapar stannar på din enhet, under din kontroll.
+**Kort sagt:** QC Inspector samlar inte in någonting. Appen innehåller ingen analys, reklam eller
+kraschrapportering och har inga användarkonton. Alla inspektioner, foton och rapporter du skapar
+stannar på din enhet, under din kontroll. Appen använder nätverket till en enda sak: att genomföra
+ett köp via Google Play.
 
 Kontakt: **qcinspectorapp@gmail.com**
 
@@ -131,9 +139,11 @@ Frågor om denna policy kan skickas till qcinspectorapp@gmail.com.
 Inga. Utvecklaren samlar inte in, tar emot, överför, lagrar, säljer eller delar några
 personuppgifter från denna app. Det är inte bara ett löfte — det följer av hur appen är byggd:
 
-- Android-appen begär **inte behörigheten `INTERNET`**. Den är tekniskt oförmögen att skicka dina
-  uppgifter någonstans.
-- Appen innehåller ingen kod för analys, telemetri, reklam, attribuering eller kraschrapportering.
+- **Appens enda användning av nätverket är Google Plays betaltjänst**, för att genomföra och
+  återställa köp. Den begär `INTERNET` och `ACCESS_NETWORK_STATE` endast av det skälet, och den
+  trafiken går mellan din enhet och Google. Det finns ingen server hos utvecklaren att nå.
+- Appen innehåller ingen kod som laddar upp dina inspektioner, foton eller rapporter någonstans,
+  och ingen kod för analys, telemetri, reklam, attribuering eller kraschrapportering.
 - Det finns inga användarkonton, ingen inloggning, registrering eller molnsynkronisering. Appen har
   ingen server.
 - Appen använder inte enhetens plats, kontakter, kalender, mikrofon, samtalslistor eller listan över
@@ -173,6 +183,10 @@ funktioner:
 - **Exportera till mapp** — skriver en kopia av dina uppgifter till en mapp du väljer, även en plats
   i molnlagring om det är vad du väljer.
 - **Rapport- och frågebankspaket** — exporterar en fil som du kan lämna över till en kollega.
+- **Genomföra eller återställa ett köp** — hanteras av Google Plays betaltjänst. Google hanterar
+  betalningen och meddelar appen om du äger produkten. Utvecklaren får inga betaluppgifter och
+  inga personuppgifter, bara det svaret. Googles egen integritetspolicy gäller för den
+  transaktionen.
 
 I samtliga fall väljer du mottagaren, och dina uppgifter går dit direkt. De passerar inte
 utvecklaren, som varken får någon kopia eller någon avisering. När du väl har skickat en rapport
