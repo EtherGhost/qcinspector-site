@@ -1,6 +1,6 @@
 # QC Inspector — Privacy Policy
 
-_Last updated 22 September 2026. Applies to QC Inspector (`se.cloudsite.qcinspector`) on Android and desktop._
+_Last updated 23 December 2026. Applies to QC Inspector (`se.cloudsite.qcinspector`) on Android and desktop._
 
 **Short version:** QC Inspector collects nothing. It contains no analytics, advertising or crash
 reporting and has no user accounts. Every inspection, photo and report you create stays on your
@@ -49,10 +49,14 @@ or to any third party by the app.
 
 ## 4. Camera and photos
 
-When you attach a photo, QC Inspector hands the job to your device's own camera app or file picker
-rather than operating the camera itself. The app declares no `CAMERA` permission — the camera app
-you choose handles its own permissions under its own privacy policy. The resulting image is saved
-into QC Inspector's private app storage and attached to the inspection you were working on.
+QC Inspector has a camera of its own, and asks for the `CAMERA` permission the first time you take
+a photo. The camera is on only while its screen is open, and only for the photos you take; nothing
+is recorded in the background, and the camera sends nothing anywhere. If you prefer, Settings lets
+you use your phone's own camera app instead. Android still asks QC Inspector for the permission
+before it may hand the photo over, and what that app does is covered by its own privacy policy. You
+can also pick an existing image with your device's file picker. Either way, the image is saved into
+QC Inspector's private app storage and attached to the inspection you were working on. If you
+refuse the permission, you can still attach photos from the file picker.
 
 ## 5. When data leaves your device
 
@@ -120,7 +124,7 @@ Questions about this policy or about the app: **qcinspectorapp@gmail.com**
 
 # QC Inspector — Integritetspolicy
 
-_Senast uppdaterad 22 september 2026. Gäller QC Inspector (`se.cloudsite.qcinspector`) för Android och dator._
+_Senast uppdaterad 23 december 2026. Gäller QC Inspector (`se.cloudsite.qcinspector`) för Android och dator._
 
 **Kort sagt:** QC Inspector samlar inte in någonting. Appen innehåller ingen analys, reklam eller
 kraschrapportering och har inga användarkonton. Alla inspektioner, foton och rapporter du skapar
@@ -166,10 +170,14 @@ eller till någon tredje part av appen.
 
 ## 4. Kamera och foton
 
-När du lägger till ett foto lämnar QC Inspector över uppgiften till enhetens egen kameraapp eller
-filväljare i stället för att själv styra kameran. Appen begär ingen `CAMERA`-behörighet — den
-kameraapp du väljer hanterar sina egna behörigheter under sin egen integritetspolicy. Bilden sparas
-sedan i QC Inspectors privata lagring och kopplas till den inspektion du arbetade med.
+QC Inspector har en egen kamera och ber om `CAMERA`-behörigheten första gången du tar ett foto.
+Kameran är på bara medan dess skärm är öppen, och bara för de foton du tar; inget spelas in i
+bakgrunden och kameran skickar ingenting någonstans. Vill du hellre kan du i Inställningar välja
+telefonens egen kameraapp i stället. Android kräver ändå behörigheten av QC Inspector innan fotot
+kan lämnas över, och vad den appen gör omfattas av dess egen integritetspolicy. Du kan också välja
+en befintlig bild med enhetens filväljare. Oavsett sätt sparas bilden i QC Inspectors privata
+lagring och kopplas till den inspektion du arbetade med. Nekar du behörigheten kan du fortfarande
+lägga till foton från filväljaren.
 
 ## 5. När uppgifter lämnar din enhet
 
